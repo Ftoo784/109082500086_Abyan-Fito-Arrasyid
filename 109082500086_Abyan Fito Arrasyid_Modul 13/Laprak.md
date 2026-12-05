@@ -1397,9 +1397,7 @@ int main() {
 
 ### Output Unguided 1 :
 
-##### Output 1
-
-
+##### Output 1 <img width="792" height="440" alt="Soal 1" src=https://github.com/Ftoo784/109082500086_Abyan-Fito-Arrasyid/blob/main/109082500086_Abyan%20Fito%20Arrasyid_Modul%2013/Output/Soal1.png/>
 
 Program ini menerapkan Multi-Linked List dua arah (doubly linked list) yang menghubungkan list induk dengan list anak di dalam setiap elemen induknya. Penambahan maupun penghapusan data anak dilakukan dengan mengakses simpul induknya terlebih dahulu, sedangkan saat menghapus simpul induk (delP atau delAll), seluruh simpul anak di dalamnya otomatis ikut dihapus dan didealokasi terlebih dahulu agar tidak terjadi kebocoran memori.
 
@@ -1651,9 +1649,7 @@ int main() {
 
 ### Output Unguided 2 :
 
-##### Output 1
-
-
+##### Output 1 <img width="579" height="769" alt="Soal 1" src= https://github.com/Ftoo784/109082500086_Abyan-Fito-Arrasyid/blob/main/109082500086_Abyan%20Fito%20Arrasyid_Modul%2013/Output/Soal2.png/>
 
 Program ini menerapkan Circular Linked List untuk menyimpan data mahasiswa (Nama, NIM, Jenis Kelamin, dan IPK), di mana pointer next pada elemen terakhir menunjuk kembali ke elemen pertama (L.First). Di dalam main.cpp, data mahasiswa disisipkan dari depan (insertFirst), belakang (insertLast), maupun setelah NIM tertentu yang dicari memakai findElm (insertAfter), sehingga urutan data tersusun rapi dari NIM 01 hingga 08 saat dicetak melingkar dengan perulangan do-while.
 
