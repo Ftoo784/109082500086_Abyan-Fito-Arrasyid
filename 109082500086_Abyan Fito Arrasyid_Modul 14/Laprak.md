@@ -465,8 +465,7 @@ int main() {
 
 ### Output Unguided 1 :
 
-##### Output 1
-
+##### Output 1 <img width="951" height="322" alt="Soal 1" src= https://github.com/Ftoo784/109082500086_Abyan-Fito-Arrasyid/blob/main/109082500086_Abyan%20Fito%20Arrasyid_Modul%2014/Output/Soal1.png
 
 
 Secara sederhana, program ini merepresentasikan struktur data Graph tak berarah berbasis adjacency list yang dilengkapi dengan fitur penelusuran DFS (Depth-First Search) dan BFS (Breadth-First Search). Alurnya dimulai dari menyiapkan graf kosong, menambahkan delapan simpul (A hingga H), lalu menghubungkannya secara dua arah menggunakan addEdgeLast agar urutan jalur tetangga tersimpan sesuai urutan penyisipan. Setelah daftar ketetanggaan ditampilkan lewat PrintInfoGraph, program mengatur ulang status kunjungan simpul (ResetVisited) sebelum menelusuri graf mulai dari simpul A secara mendalam memakai rekursi pada PrintDFS dan melebar per level memakai antrean (queue) pada PrintBFS.
